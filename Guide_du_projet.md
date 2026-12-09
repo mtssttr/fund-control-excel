@@ -30,9 +30,9 @@ Then choose 24 September. Follow a transaction from Rapprochements back to its R
 
 After applying the five supported corrections, the overdue delivery remains. Move to 25 September to observe its confirmation. The corrected final net assets are EUR 1,002,641.10 and NAV per unit is EUR 100.264110. There are still legitimate pending trades with future contractual settlement dates.
 
-## What to demonstrate in an interview
+## Tracing a discrepancy
 
-Explain trade date versus settlement date; trace one cash or position discrepancy; show why pending trades belong in NAV; show that closing the investigation log cannot suppress an unresolved calculation; refresh the raw files without overwriting investigation notes. This is an AI-assisted educational simulation, not professional fund experience. Claim only the features you can independently explain, reproduce and modify.
+Compare trade date with settlement date, then trace a cash or position difference back to the source transaction. Pending trades remain part of NAV. Closing an investigation entry does not resolve an outstanding calculation difference. When refreshing source files, preserve the investigation notes.
 
 ## Vérifications et limite d’exécution
 
